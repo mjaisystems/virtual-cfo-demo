@@ -1,0 +1,44 @@
+# Shah Desai Consulting — Virtual CFO & Management Consultancy in Ahmedabad (DEMO)
+
+> Fictional demo Virtual CFO / management consultancy by MJ AI Systems. Shah Desai Consulting, CG Road, Ahmedabad offers Virtual CFO services, accounting & bookkeeping, MIS dashboards, GST and tax filing support, compliance calendar and payroll support. It is a management consultancy and accounting & tax support practice; where licensed-professional certification or representation is legally required, it coordinates with the client-appointed professional. Free first consultation on WhatsApp. All fees indicative (demo).
+
+## Key facts
+- Location: 3rd Floor, Shivalik Plaza, CG Road, Ahmedabad, Gujarat 380009 (demo address)
+- Phone/WhatsApp: +91-99999-99999 (demo number)
+- Hours: Monday–Saturday, 10:00 AM – 7:30 PM
+- Areas served: CG Road, Satellite, Bodakdev, Prahlad Nagar, Vastrapur, Bopal, Thaltej, SG Highway, Maninagar, Ahmedabad + online across India
+- Rating: 4.9 from 212 reviews (demo)
+- Languages: Hindi, Gujarati, English
+
+## Indicative fees (Ahmedabad market ranges, 2026; govt fees + 18% GST extra)
+- Virtual CFO retainer (part-time): ₹25,000 – ₹75,000 / month (indicative; days per week, team size, reporting scope)
+- MIS dashboard setup (one-time): ₹15,000 – ₹50,000 (indicative; data sources, kpis, automation level)
+- Monthly MIS & cash-flow review: ₹5,000 – ₹15,000 / month (indicative; reports aur review meetings)
+- Monthly bookkeeping: ₹4,000 – ₹15,000 / month (indicative; entries, bank accounts)
+- Payroll support: ₹300 – ₹500 / employee / month (indicative; headcount (minimum fee applies))
+- Compliance calendar & reminders: ₹2,500 – ₹5,000 / month (indicative; registrations aur filings tracked)
+- Salaried ITR filing support: ₹1,000 – ₹2,500 (indicative; deductions, hra, house property)
+- ITR with capital gains / shares / mutual funds: ₹2,500 – ₹5,000 (indicative; trades ki sankhya, property sale)
+- Freelancer / proprietor ITR support (presumptive): ₹3,000 – ₹7,500 (indicative; turnover, books ki quality)
+- Business ITR & financial statements support: ₹5,000 – ₹15,000+ (indicative; books quality, balance-sheet preparation)
+- GST registration support: ₹2,000 – ₹3,500 (indicative; entity type, address proof (govt fee nil))
+- GST monthly returns support (GSTR-1 + 3B): ₹1,500 – ₹4,000 / month (indicative; invoices, reconciliation volume)
+- GST annual return support (GSTR-9 / 9C): ₹8,000 – ₹25,000 (indicative; turnover, mismatch level)
+- TDS return support (quarterly): ₹2,000 – ₹5,000 / quarter (indicative; deductees aur challans)
+- Notice documentation & reply support: ₹5,000 – ₹25,000+ (indicative; notice type, documents aur hearings)
+- Monthly plans: Starter ₹2,500/month se, Business ₹7,500/month se, Virtual CFO ₹25,000/month se
+
+## Tax facts used on site (FY 2025-26)
+- New regime slabs: nil to ₹4L, 5% (4–8L), 10% (8–12L), 15% (12–16L), 20% (16–20L), 25% (20–24L), 30% above ₹24L
+- Standard deduction ₹75,000 (new) / ₹50,000 (old); 87A rebate up to ₹60,000 makes taxable income up to ₹12L tax-free (salary ₹12.75L)
+- Calculator figures are indicative estimates, not tax advice
+
+## Pages
+- [Home](https://mjaisystems.github.io/virtual-cfo-demo/): overview, tax calculator, deadline calendar
+- [Services & Fees](https://mjaisystems.github.io/virtual-cfo-demo/services.html)
+- [Virtual CFO & MIS Dashboards](https://mjaisystems.github.io/virtual-cfo-demo/virtual-cfo.html)
+- [Accounting, Bookkeeping, Payroll & Compliance](https://mjaisystems.github.io/virtual-cfo-demo/accounting-bookkeeping.html)
+- [GST Compliance Support](https://mjaisystems.github.io/virtual-cfo-demo/gst.html)
+- [Tax Filing Support](https://mjaisystems.github.io/virtual-cfo-demo/tax-filing.html)
+- [About](https://mjaisystems.github.io/virtual-cfo-demo/about.html)
+- [Contact](https://mjaisystems.github.io/virtual-cfo-demo/contact.html): free consultation
